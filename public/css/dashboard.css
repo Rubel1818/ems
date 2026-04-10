@@ -1,0 +1,93 @@
+body {
+    font-family: 'Hind Siliguri', sans-serif;
+    overflow-x: hidden;
+}
+
+.dashboard-wrapper {
+    display: flex;
+}
+
+.main-navbar {
+    background: #2c3e50;
+    border-bottom: 3px solid #2ecc71;
+}
+
+.main-sidebar {
+    width: 260px;
+    background: #1a1d20;
+    min-height: 100vh;
+    transition: .3s;
+}
+
+.sidebar-inner {
+    padding: 20px 15px;
+}
+
+.user-panel {
+    border-bottom: 1px solid rgba(255, 255, 255, .1);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 6px;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #c2c7d0;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    transition: .25s;
+}
+
+.sidebar-menu a:hover {
+    background: #2ecc7120;
+    color: #2ecc71;
+}
+
+.sidebar-menu i {
+    width: 25px;
+    text-align: center;
+}
+
+.main-content {
+    flex: 1;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+.main-sidebar.collapsed {
+    width: 70px;
+}
+
+.main-sidebar.collapsed span {
+    display: none;
+}
+
+.nav-link {
+    color: #ecf0f1 !important;
+}
+
+@media(max-width:768px) {
+
+    .main-sidebar {
+        position: fixed;
+        left: -260px;
+        top: 0;
+        z-index: 1050;
+    }
+
+    .main-sidebar.show {
+        left: 0;
+    }
+
+}

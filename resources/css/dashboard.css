@@ -1,0 +1,23 @@
+.main-sidebar {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 260px;
+    height: 100vh;
+
+    background: linear-gradient(180deg, #0f172a, #020617);
+
+    overflow-y: auto;
+
+    z-index: 1000;
+
+}
+
+.sidebar-inner {
+    padding-left: 25px !important;
+    /* যতটুকু ডান দিকে সরাতে চান */
+    padding: 20px 14px;
+
+}
